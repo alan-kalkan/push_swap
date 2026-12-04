@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:46:49 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/04 16:29:10 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/04 18:32:40 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,5 +43,5 @@ void	parse_args(int argc, char **argv, t_data *data);
 void	print_data(t_data *data);
 void	push_val_to_a(t_data *data, int val);
 void	error_exit(t_data *data);
-
+void	swap_a(t_data *data);
 #endif

@@ -6,7 +6,7 @@
 #    By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/01 10:40:23 by akalkan           #+#    #+#              #
-#    Updated: 2026/12/04 14:26:37 by akalkan          ###   ########.fr        #
+#    Updated: 2026/12/04 18:12:55 by akalkan          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,7 +25,8 @@ SRCS		=	stack_utils.c \
 				parse_flags.c \
 				parse_args.c \
 				testing_file.c \
-				errors.c
+				errors.c \
+				operations/swap_a.c
 
 
 OBJS		= $(SRCS:.c=.o)

@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/03 16:32:44 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/04 18:17:56 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,8 +38,7 @@ int	main(int argc, char **argv)
 		return (0);
 	init_data(&data);
 	parse_args(argc, argv, &data);
+	swap_a(&data);
 	print_data(&data);
-	/* check si les ints sont valides si oui return 1 si non return 0*/
-	//parse_int(argc, argv);
-	return (0);
+
 }

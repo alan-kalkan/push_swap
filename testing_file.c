@@ -6,7 +6,7 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 16:31:37 by akalkan           #+#    #+#             */
-/*   Updated: 2026/12/03 16:36:38 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/04 17:57:37 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,8 @@ static void	print_stack_a(t_stack *a)
 	i = 0;
 	while (a)
 	{
-		printf(" [%d] -> value : %d | index : %d\n", i, a->value, a->index);
+		printf(" [%d] -> value : %d | index : %d | next : %p | prev : %p\n",
+			i, a->value, a->index, (void *)a->next, (void *)a->prev);
 		a = a->next;
 		i++;
 	}
