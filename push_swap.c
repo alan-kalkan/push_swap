@@ -6,13 +6,13 @@
 /*   By: akalkan <akalkan@student.42nice.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:40:12 by mbodin            #+#    #+#             */
-/*   Updated: 2026/12/04 18:17:56 by akalkan          ###   ########.fr       */
+/*   Updated: 2026/12/07 18:23:54 by akalkan          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void	init_data (t_data *data)
+static void	init_data(t_data *data)
 {
 	int	i;
 
@@ -38,7 +38,8 @@ int	main(int argc, char **argv)
 		return (0);
 	init_data(&data);
 	parse_args(argc, argv, &data);
-	swap_a(&data);
+	rotate_a(&data);
 	print_data(&data);
-
+	rotate_reverse_a(&data);
+	print_data(&data);
 }
